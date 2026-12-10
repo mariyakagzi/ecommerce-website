@@ -53,17 +53,6 @@ class Pages extends BaseController
         return view('kids-flashcards-privacy', $data);
     }
 
-    public function smartCalculatorPrivacy()
-    {
-        $data = [
-            'title'           => 'Privacy Policy - Smart Calculator: Utilities (Android App) - Kagzi Ventures',
-            'metaDescription' => 'Privacy Policy for the Smart Calculator: Utilities Android app (com.mariya.smartcalc) by Kagzi Ventures, Indore. No personal data collected by us; calculation data stays on your device; banner ads served by Google AdMob.',
-            'metaKeywords'    => 'Smart Calculator Utilities privacy policy, com.mariya.smartcalc, Kagzi Ventures, Google AdMob, Android app privacy',
-        ];
-
-        return view('smart-calculator-privacy', $data);
-    }
-
     public function terms()
     {
         $data = [

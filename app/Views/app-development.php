@@ -170,13 +170,9 @@ $tech = ['Kotlin', 'Java', 'Flutter', 'React Native', 'PHP', 'CodeIgniter', 'Lar
                         </div>
                         <div class="flex-grow-1 mb-2">
                             <h4 class="font-weight-bold mb-1" style="font-family:'Urbanist',sans-serif; color:#0F172A;">Our Android Apps</h4>
-                            <p class="mb-1 text-muted"><strong>Kids Learning Flashcards</strong> (com.kids.kidsflashcard) &ndash; an ad-free educational flashcard app for toddlers and preschoolers, developed by Mariya Hyderabadwala.</p>
-                            <p class="mb-0 text-muted"><strong>Smart Calculator: Utilities</strong> (com.mariya.smartcalc) &ndash; an offline-first calculator and utility toolkit with a currency converter, developed by Kagzi Ventures.</p>
+                            <p class="mb-0 text-muted"><strong>Kids Learning Flashcards</strong> (com.kids.kidsflashcard) &ndash; an ad-free educational flashcard app for toddlers and preschoolers, developed by Mariya Hyderabadwala.</p>
                         </div>
-                        <div class="d-flex flex-column mb-2">
-                            <a href="<?= base_url('kids-learning-flashcards-privacy') ?>" class="btn btn-outline-primary font-weight-bold mb-2">Flashcards Privacy <i class="fa fa-arrow-right ml-1"></i></a>
-                            <a href="<?= base_url('smart-calculator-privacy') ?>" class="btn btn-outline-primary font-weight-bold">Calculator Privacy <i class="fa fa-arrow-right ml-1"></i></a>
-                        </div>
+                        <a href="<?= base_url('kids-learning-flashcards-privacy') ?>" class="btn btn-outline-primary font-weight-bold mb-2">Privacy Policy <i class="fa fa-arrow-right ml-1"></i></a>
                     </div>
                 </div>
             </section>

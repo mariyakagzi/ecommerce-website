@@ -124,22 +124,11 @@
                                 <p class="mb-0">Phone / WhatsApp: <a href="https://wa.me/919753875213" style="color: #1D5EB8;">+91 97538 75213</a></p>
                             </div>
 
-                            <p class="mt-3 mb-2">
-                                <strong>Mobile apps:</strong> Kagzi Ventures also publishes Android apps. Each app has its own privacy policy, which explains
-                                exactly what that app does and does not collect:
+                            <p class="mt-3">
+                                <strong>Mobile apps:</strong> Kagzi Ventures also publishes Android apps. The privacy policy for
+                                <em>Kids Learning Flashcards</em> (com.kids.kidsflashcard) is available at
+                                <a href="<?= base_url('kids-learning-flashcards-privacy') ?>" style="color: #1D5EB8;">Kids Learning Flashcards Privacy Policy</a>.
                             </p>
-                            <ul class="pl-4">
-                                <li>
-                                    <em>Kids Learning Flashcards</em> (com.kids.kidsflashcard) &ndash;
-                                    <a href="<?= base_url('kids-learning-flashcards-privacy') ?>" style="color: #1D5EB8;">Kids Learning Flashcards Privacy Policy</a>
-                                    (no personal data collected, no ads).
-                                </li>
-                                <li>
-                                    <em>Smart Calculator: Utilities</em> (com.mariya.smartcalc) &ndash;
-                                    <a href="<?= base_url('smart-calculator-privacy') ?>" style="color: #1D5EB8;">Smart Calculator: Utilities Privacy Policy</a>
-                                    (calculation data stays on your device; banner ads are served by Google AdMob).
-                                </li>
-                            </ul>
 
                             <h3 class="font-weight-bold mt-5 mb-3" style="font-family: 'Urbanist', sans-serif; color: #0F172A; font-size: 1.4rem;">11. Governing Law &amp; Jurisdiction</h3>
                             <p>
