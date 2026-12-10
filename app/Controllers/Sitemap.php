@@ -80,6 +80,12 @@ class Sitemap extends BaseController
                 'priority'   => '0.3',
             ],
             [
+                'url'        => $baseUrl . 'smart-calculator-privacy',
+                'lastmod'    => date('Y-m-d'),
+                'changefreq' => 'yearly',
+                'priority'   => '0.3',
+            ],
+            [
                 'url'        => $baseUrl . 'terms-conditions',
                 'lastmod'    => date('Y-m-d'),
                 'changefreq' => 'yearly',
