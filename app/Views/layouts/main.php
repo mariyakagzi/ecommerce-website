@@ -1083,7 +1083,9 @@ if (!isset($allCategories) || empty($allCategories)) {
                         <span class="text-muted mr-3">|</span>
                         <a href="<?= base_url('terms-conditions') ?>" class="mr-3">Terms of Use</a>
                         <span class="text-muted mr-3">|</span>
-                        <a href="<?= base_url('kids-learning-flashcards-privacy') ?>" class="mr-3">App Privacy</a>
+                        <a href="<?= base_url('kids-learning-flashcards-privacy') ?>" class="mr-3">Flashcards App Privacy</a>
+                        <span class="text-muted mr-3">|</span>
+                        <a href="<?= base_url('smart-calculator-privacy') ?>" class="mr-3">Calculator App Privacy</a>
                         <a href="#top" class="scroll-top-btn ml-2" title="Back to top">
                             <i class="fa fa-chevron-up"></i>
                         </a>
